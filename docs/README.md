@@ -27,6 +27,26 @@ You can follow me on Mastodon [@villares@ciberlandia.pt](https://ciberlandia.pt/
 
 ---
 
+### sketch_2026_11_28
+
+![sketch_2026_11_28](https://raw.githubusercontent.com/villares/sketch-a-day/main/2026/sketch_2026_11_28/sketch_2026_11_28.png)
+
+[sketch_2026_11_28](https://github.com/villares/sketch-a-day/tree/main/2026/sketch_2026_11_28) [[py5](https://py5coding.org/)]
+
+
+
+---
+
+### sketch_2026_11_27
+
+![sketch_2026_11_27](https://raw.githubusercontent.com/villares/sketch-a-day/main/2026/sketch_2026_11_27/sketch_2026_11_27.png)
+
+[sketch_2026_11_27](https://github.com/villares/sketch-a-day/tree/main/2026/sketch_2026_11_27) [[py5](https://py5coding.org/)]
+
+
+
+---
+
 ### sketch_2026_11_26
 
 ![sketch_2026_11_26](https://raw.githubusercontent.com/villares/sketch-a-day/main/2026/sketch_2026_11_26/sketch_2026_11_26.png)
