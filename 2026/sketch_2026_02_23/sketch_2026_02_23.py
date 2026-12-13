@@ -116,8 +116,7 @@ class Combo:
 def key_pressed():
     if py5.key == 'p':
         py5.save_frame('###.png')
-    elif py5.key == 's':
-        process_seeds()
+
     
 py5.run_sketch(block=False)
 
