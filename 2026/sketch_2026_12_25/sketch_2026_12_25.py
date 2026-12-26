@@ -11,7 +11,7 @@ k = 0
 def setup():
     py5.size(W + 100, W + 100)
     py5.no_smooth()
-    py5.color_mode(py5.CMAP, 'jet', 20)
+    py5.color_mode(py5.CMAP, 'jet', 20) 
     py5.no_stroke()
     py5.random_seed(3)
     for _ in range(N):
@@ -24,31 +24,28 @@ def setup():
     elements.sort(key=lambda e:e[1]**2 + e[0]**2, reverse=True)
 
 def draw():
+    global k
     py5.background('k')
     py5.translate(W / 2 + 50, W / 2 + 50)
     amt = 0.02
     for element in elements:
         x, y, d, tx, ty, td, *_ = element
         for i in range(M):
-            py5.fill((i / M * 20) % 20)  # colormap in range 0->80, d in range 10->90
+            py5.fill(i / M * 20)   # cor baseada no número da cópia rotacionada
             py5.rotate(np.pi * 2 / M)
             py5.circle(x, y, d)
-            #py5.circle(-x, y, d)
+            #py5.circle(-x, y, d)  # desativei o espelhamento
         new_x = py5.lerp(x, tx, amt)
         new_y = py5.lerp(y, ty, amt)
         new_d = py5.lerp(d, td, amt)
         element[:3] = new_x, new_y, new_d
-    
-    global k
-    f = py5.frame_count
-    if f % 10 == 0:
+    # sorteio de novas posições-alvo
+    if py5.frame_count % 10 == 0:
         a, b, c = [elements[(k + offset) % N] for offset in range(3)]
         a[3:6] = b[6:]
         b[3:6] = c[6:]
         c[3:6] = a[6:]
         k += 1  
     
-             
-     
 py5.run_sketch(block=False)
 
