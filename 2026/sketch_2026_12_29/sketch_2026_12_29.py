@@ -33,6 +33,9 @@ def key_pressed():
     if py5.key == 'r':
         for m in modulos:
             m.r_alvo = py5.random_choice((0, 1, 2, 3))
+    elif py5.key == 's':
+        py5.save_frame('####.png')
+
 
 def mouse_exited():
     global dentro
