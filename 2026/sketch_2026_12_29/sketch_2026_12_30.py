@@ -3,20 +3,18 @@ import py5
 N = 10
 modulos = []
 dentro = True
-A = 'lightblue'
-B = 'darkblue'
 
 
 def setup():
     py5.size(600, 600)
     py5.color_mode(py5.CMAP, 'viridis', 255)
     py5.rect_mode(py5.CENTER)
-    w = py5.width / N
+    w = py5.width / N    
     for i in range(N):
         x = w * i + w / 2
         for j in range(N):
             y = w * j + w / 2
-            r = 0 #py5.random_choice((0, 1, 2, 3))
+            n = py5.os_noise(
             modulos.append(Modulo(x, y, w, r))
             
 def draw():

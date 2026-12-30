@@ -3,12 +3,10 @@ import py5
 N = 10
 modulos = []
 dentro = True
-A = 'lightblue'
-B = 'darkblue'
-
 
 def setup():
     py5.size(600, 600)
+    py5.color_mode(py5.CMAP, 'viridis', 255)
     py5.rect_mode(py5.CENTER)
     w = py5.width / N
     for i in range(N):
@@ -32,6 +30,9 @@ def key_pressed():
     if py5.key == 'r':
         for m in modulos:
             m.r_alvo = py5.random_choice((0, 1, 2, 3))
+    elif py5.key == 's':
+        py5.save_frame('####.png')
+
 
 def mouse_exited():
     global dentro
@@ -56,9 +57,9 @@ class Modulo:
         py5.translate(x, y)
         py5.rotate(self.r * py5.HALF_PI)
         py5.no_stroke()
-        py5.fill(A)
+        py5.fill(self.r * 32)
         py5.square(0, 0, self.w)
-        py5.fill(B)
+        py5.fill(255 - self.r * 32)
         py5.triangle(-hw,  hw,
                       hw,  hw,
                       hw, -hw)
