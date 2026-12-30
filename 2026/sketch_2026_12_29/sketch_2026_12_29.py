@@ -1,6 +1,6 @@
 import py5
 
-N = 10
+N = 22
 modulos = []
 dentro = True
 
@@ -14,8 +14,8 @@ def setup():
         x = w * i + w / 2
         for j in range(N):
             y = w * j + w / 2
-            n = py5.os_noise(
-            modulos.append(Modulo(x, y, w, r))
+            rot = int(i * j) % 7
+            modulos.append(Modulo(x, y, w, rot))
             
 def draw():
     py5.background(128)
