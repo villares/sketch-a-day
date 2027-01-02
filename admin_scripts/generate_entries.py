@@ -94,6 +94,7 @@ if year_path.is_dir():
 else:
     sketch_folders = []  # for the benefit of next_day.py
     print(f"{__file__}: Couldn't find the sketch-a-day year folder!")
+print(sketch_folders)
 
 readme_path = base_path / 'docs' / 'README.md'
 
@@ -104,7 +105,9 @@ def most_recent_entry(readme_as_lines):
         if '![' in line
     )
     try:
-        return next(entry_images)[:10]
+        nei = next(entry_images)
+        print(nei)
+        return nei[:10]
     except StopIteration:
         return 'Something wrong. No dated images found!'
     
@@ -219,6 +222,9 @@ def main(args):
     last_done_message = 'Last entry: ' + last_done
     print(last_done_message)
     change_log.append(last_done_message)
+    # TODO this is britle and hard to remember on 1st Jan every year...
+    # works if you keep a dummy entry CURRENT_YEAR_00_00 
+    
     # find folders after the last_done one (folders start with ISO date)
     rev_sorted_folders = sorted(sketch_folders, reverse=True)
     not_done = lambda f: last_done not in f
