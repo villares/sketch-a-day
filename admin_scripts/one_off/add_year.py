@@ -1,3 +1,6 @@
+# THIS DOESN'T FIX THE README ITSELF
+# TODO: fix the readme too!
+
 from pathlib import Path
 
 base_path = Path('/home/villares/GitHub/sketch-a-day/docs/')
